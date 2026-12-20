@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "stillwater-theme",
+  "displayName": "Stillwater",
+  "version": "1.0.0",
+  "description": "Paired dark and light reflecting-pool themes with gently swimming koi, expanding ripples, soft caustics, and a calm, readable chat column.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "black971y-rgb",
+    "url": "https://github.com/black971y-rgb"
+  },
+  "homepage": "https://github.com/black971y-rgb/stillwater-theme",
+  "repository": "https://github.com/black971y-rgb/stillwater-theme",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "dark",
+    "light",
+    "stillwater",
+    "koi",
+    "reflecting-pool",
+    "basalt",
+    "travertine",
+    "lotus"
+  ]
+}

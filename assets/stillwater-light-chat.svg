@@ -1,0 +1,281 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Calm warm sunlit travertine base -->
+    <radialGradient id="chat-travertine-base" cx="50%" cy="50%" r="72%">
+      <stop offset="0%" stop-color="#F6F2EA"/>
+      <stop offset="65%" stop-color="#EFE8DB"/>
+      <stop offset="100%" stop-color="#E6DDD0"/>
+    </radialGradient>
+
+    <!-- Calm reading column travertine sanctuary veil -->
+    <linearGradient id="light-reading-sanctuary" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F6F2EA" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#F6F2EA" stop-opacity="0.65"/>
+      <stop offset="30%" stop-color="#F6F2EA" stop-opacity="0.92"/>
+      <stop offset="70%" stop-color="#F6F2EA" stop-opacity="0.92"/>
+      <stop offset="82%" stop-color="#F6F2EA" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#F6F2EA" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="caustic-blur" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="floor-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="lotus-shadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="6.5"/>
+    </filter>
+
+    <linearGradient id="l-koi-ivory" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EEE6DB"/>
+      <stop offset="50%" stop-color="#FAF7F1"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="l-koi-vermilion" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E26446"/>
+      <stop offset="100%" stop-color="#B9412A"/>
+    </linearGradient>
+    <linearGradient id="l-koi-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C68937"/>
+      <stop offset="52%" stop-color="#E4AF55"/>
+      <stop offset="100%" stop-color="#F4D389"/>
+    </linearGradient>
+    <linearGradient id="l-koi-fin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#C8D6D4" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="l-koi-gold-fin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6DBA0" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#CFA058" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <linearGradient id="petal-outer" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#C9647A"/>
+      <stop offset="50%" stop-color="#EA9FB0"/>
+      <stop offset="100%" stop-color="#FFF4F7"/>
+    </linearGradient>
+    <linearGradient id="petal-mid" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#DA7990"/>
+      <stop offset="55%" stop-color="#F2B9C7"/>
+      <stop offset="100%" stop-color="#FFF6F8"/>
+    </linearGradient>
+    <linearGradient id="petal-inner" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#E699AB"/>
+      <stop offset="55%" stop-color="#FAD8E0"/>
+      <stop offset="100%" stop-color="#FFFAFB"/>
+    </linearGradient>
+    <radialGradient id="lotus-core" cx="45%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#F5CF74"/>
+      <stop offset="70%" stop-color="#D69937"/>
+      <stop offset="100%" stop-color="#AF731F"/>
+    </radialGradient>
+    <radialGradient id="lily-sage" cx="38%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#9CBAA5"/>
+      <stop offset="65%" stop-color="#779B84"/>
+      <stop offset="100%" stop-color="#5A7E68"/>
+    </radialGradient>
+
+    <g id="edge-sun-kohaku">
+      <g transform="translate(13, 18)" opacity="0.18" filter="url(#floor-shadow)">
+        <path d="M 42,0 C 36,-12 15,-14 -5,-10 C -19,-7 -30,-3 -37,0 C -30,3 -19,7 -5,10 C 15,14 36,12 42,0 Z" fill="#4E686B"/>
+      </g>
+      <g class="koi-tail">
+        <path d="M -34,0 C -49,-15 -63,-17 -58,-4 C -53,-1 -50,0 -58,4 C -63,17 -49,15 -34,0 Z" fill="url(#l-koi-fin)"/>
+      </g>
+      <g class="koi-fin-l">
+        <path d="M 8,-9 C 18,-25 30,-24 25,-9 Z" fill="url(#l-koi-fin)"/>
+      </g>
+      <g class="koi-fin-r">
+        <path d="M 8,9 C 18,25 30,24 25,9 Z" fill="url(#l-koi-fin)"/>
+      </g>
+      <path d="M 42,0 C 36,-12 15,-14 -5,-10 C -19,-7 -30,-3 -37,0 C -30,3 -19,7 -5,10 C 15,14 36,12 42,0 Z" fill="url(#l-koi-ivory)" stroke="#D7CEBF" stroke-width="0.6"/>
+      <path d="M 32,-5 C 23,-11 11,-11 5,-5 C 10,2 21,3 31,-2 Z" fill="url(#l-koi-vermilion)"/>
+      <path d="M -2,-9 C -11,-9 -19,-5 -21,1 C -14,7 -4,6 1,1 Z" fill="url(#l-koi-vermilion)"/>
+      <circle cx="33" cy="-5.2" r="1.4" fill="#23292E"/>
+      <circle cx="33" cy="5.2" r="1.4" fill="#23292E"/>
+    </g>
+
+    <g id="edge-sun-gold">
+      <g transform="translate(12, 16)" opacity="0.17" filter="url(#floor-shadow)">
+        <path d="M 38,0 C 32,-11 13,-13 -5,-9 C -17,-6 -26,-3 -33,0 C -26,3 -17,6 -5,9 C 13,13 32,11 38,0 Z" fill="#4E686B"/>
+      </g>
+      <g class="koi-tail">
+        <path d="M -30,0 C -44,-14 -56,-15 -51,-3 C -47,-1 -45,0 -51,3 C -56,15 -44,14 -30,0 Z" fill="url(#l-koi-gold-fin)"/>
+      </g>
+      <g class="koi-fin-l">
+        <path d="M 7,-8 C 16,-22 27,-21 22,-8 Z" fill="url(#l-koi-gold-fin)"/>
+      </g>
+      <g class="koi-fin-r">
+        <path d="M 7,8 C 16,22 27,21 22,8 Z" fill="url(#l-koi-gold-fin)"/>
+      </g>
+      <path d="M 38,0 C 32,-11 13,-13 -5,-9 C -17,-6 -26,-3 -33,0 C -26,3 -17,6 -5,9 C 13,13 32,11 38,0 Z" fill="url(#l-koi-gold)" stroke="#CFA35B" stroke-width="0.6"/>
+      <circle cx="29.5" cy="-4.8" r="1.35" fill="#23292E"/>
+      <circle cx="29.5" cy="4.8" r="1.35" fill="#23292E"/>
+    </g>
+  </defs>
+
+  <style>
+    .caustics-edge {
+      animation: driftEdge 29s ease-in-out infinite alternate;
+      transform-origin: 800px 500px;
+    }
+    @keyframes driftEdge {
+      0%   { transform: translate(-14px, -10px) scale(1.01); opacity: 0.62; }
+      100% { transform: translate(14px, 12px) scale(1.04); opacity: 0.84; }
+    }
+
+    .koi-tail { transform-origin: -30px 0px; animation: tailSway 4.2s ease-in-out infinite; }
+    .koi-fin-l { transform-origin: 9px -8px; animation: finL 4.7s ease-in-out infinite; }
+    .koi-fin-r { transform-origin: 9px 8px; animation: finR 4.7s ease-in-out infinite; }
+    @keyframes tailSway { 0%, 100% { transform: rotate(-8deg); } 50% { transform: rotate(8deg); } }
+    @keyframes finL { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-9deg); } }
+    @keyframes finR { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(9deg); } }
+
+    /* Outer-bank koi paths — keep the center reading column serene and clear */
+    .swim-left {
+      offset-path: path("M 130,180 C 225,275 235,500 175,725 C 120,885 48,805 60,550 C 70,355 74,125 130,180 Z");
+      offset-rotate: auto;
+      animation: swimLoop 54s linear infinite;
+    }
+    .swim-right {
+      offset-path: path("M 1470,835 C 1370,740 1360,540 1425,365 C 1480,225 1548,305 1536,520 C 1525,685 1522,885 1470,835 Z");
+      offset-rotate: auto;
+      animation: swimLoop 58s linear infinite;
+      animation-delay: -20s;
+    }
+    @keyframes swimLoop {
+      from { offset-distance: 0%; }
+      to   { offset-distance: 100%; }
+    }
+
+    .ripple-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      opacity: 0;
+    }
+    .rl-1 { animation: rippleExpand 14s cubic-bezier(0.22, 0.61, 0.36, 1) infinite; }
+    .rl-2 { animation: rippleExpand 14s cubic-bezier(0.22, 0.61, 0.36, 1) 1.6s infinite; }
+    .rr-1 { animation: rippleExpand 15.5s cubic-bezier(0.22, 0.61, 0.36, 1) 5s infinite; }
+    .rr-2 { animation: rippleExpand 15.5s cubic-bezier(0.22, 0.61, 0.36, 1) 6.6s infinite; }
+    @keyframes rippleExpand {
+      0%   { transform: scale(0.22); opacity: 0; }
+      12%  { opacity: 0.42; }
+      68%  { opacity: 0.14; }
+      100% { transform: scale(1.6); opacity: 0; }
+    }
+
+    .lotus-breathe {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: lotusFloat 16s ease-in-out infinite alternate;
+    }
+    @keyframes lotusFloat {
+      0%   { transform: translate(0px, 0px) rotate(-1.2deg); }
+      100% { transform: translate(-4px, 3px) rotate(1.3deg); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .caustics-edge, .koi-tail, .koi-fin-l, .koi-fin-r,
+      .swim-left, .swim-right, .ripple-ring, .lotus-breathe {
+        animation: none !important;
+      }
+      .swim-left { offset-distance: 32%; }
+      .swim-right { offset-distance: 42%; }
+      .rl-1, .rr-1 { opacity: 0.22; transform: scale(0.85); }
+    }
+  </style>
+
+  <!-- Base sunlit travertine floor -->
+  <rect width="1600" height="1000" fill="url(#chat-travertine-base)"/>
+
+  <!-- Subtle perimeter travertine border -->
+  <rect x="20" y="20" width="1560" height="960" rx="14" fill="none" stroke="#B6A891" stroke-width="1.2" stroke-opacity="0.28"/>
+
+  <!-- Edge-framed sunlit caustics -->
+  <g class="caustics-edge" filter="url(#caustic-blur)">
+    <ellipse cx="145" cy="275" rx="115" ry="205" transform="rotate(-12 145 275)" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-opacity="0.45"/>
+    <ellipse cx="170" cy="735" rx="110" ry="180" transform="rotate(13 170 735)" fill="none" stroke="#9ED8DA" stroke-width="10" stroke-opacity="0.22"/>
+    <ellipse cx="1455" cy="275" rx="115" ry="190" transform="rotate(10 1455 275)" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-opacity="0.42"/>
+    <ellipse cx="1430" cy="730" rx="118" ry="200" transform="rotate(-12 1430 730)" fill="none" stroke="#A2DADC" stroke-width="11" stroke-opacity="0.22"/>
+  </g>
+
+  <!-- Margin-swimming koi -->
+  <g opacity="0.86">
+    <g class="swim-left">
+      <use href="#edge-sun-kohaku" transform="scale(0.92)"/>
+    </g>
+    <g class="swim-right">
+      <use href="#edge-sun-gold" transform="scale(0.9)"/>
+    </g>
+  </g>
+
+  <!-- Expanding edge ripples -->
+  <g fill="none">
+    <g transform="translate(175, 435)">
+      <circle class="ripple-ring rl-1" cx="0" cy="0" r="76" stroke="#FFFFFF" stroke-width="1.5"/>
+      <circle class="ripple-ring rl-2" cx="0" cy="0" r="76" stroke="#83B9BD" stroke-width="1"/>
+    </g>
+    <g transform="translate(1432, 168)">
+      <circle class="ripple-ring rr-1" cx="0" cy="0" r="92" stroke="#FFFFFF" stroke-width="1.6"/>
+      <circle class="ripple-ring rr-2" cx="0" cy="0" r="92" stroke="#83B9BD" stroke-width="1.05"/>
+    </g>
+  </g>
+
+  <!-- Blush Lotus tucked gracefully in Upper-Right Margin -->
+  <g class="lotus-breathe">
+    <g transform="translate(1392, 198)">
+      <ellipse cx="10" cy="14" rx="50" ry="46" fill="#4E6768" opacity="0.14" filter="url(#lotus-shadow)"/>
+      <path d="M 0,0 L -44,-16 A 46,46 0 1,1 -38,24 Z" fill="url(#lily-sage)" stroke="#5E836D" stroke-width="0.9" stroke-opacity="0.36"/>
+    </g>
+    <g transform="translate(1486, 134)">
+      <ellipse cx="8" cy="11" rx="38" ry="35" fill="#4E6768" opacity="0.13" filter="url(#lotus-shadow)"/>
+      <path d="M 0,0 L 30,18 A 36,36 0 1,0 34,-6 Z" fill="url(#lily-sage)" stroke="#5E836D" stroke-width="0.8" stroke-opacity="0.34"/>
+    </g>
+    <g transform="translate(1436, 164) scale(0.76)">
+      <circle cx="12" cy="15" r="64" fill="#4F6668" opacity="0.14" filter="url(#lotus-shadow)"/>
+      <g>
+        <path d="M 0,0 C -17,-26 -14,-56 0,-70 C 14,-56 17,-26 0,0 Z" fill="url(#petal-outer)" transform="rotate(0)"/>
+        <path d="M 0,0 C -17,-26 -14,-56 0,-70 C 14,-56 17,-26 0,0 Z" fill="url(#petal-outer)" transform="rotate(45)"/>
+        <path d="M 0,0 C -17,-26 -14,-56 0,-70 C 14,-56 17,-26 0,0 Z" fill="url(#petal-outer)" transform="rotate(90)"/>
+        <path d="M 0,0 C -17,-26 -14,-56 0,-70 C 14,-56 17,-26 0,0 Z" fill="url(#petal-outer)" transform="rotate(135)"/>
+        <path d="M 0,0 C -17,-26 -14,-56 0,-70 C 14,-56 17,-26 0,0 Z" fill="url(#petal-outer)" transform="rotate(180)"/>
+        <path d="M 0,0 C -17,-26 -14,-56 0,-70 C 14,-56 17,-26 0,0 Z" fill="url(#petal-outer)" transform="rotate(225)"/>
+        <path d="M 0,0 C -17,-26 -14,-56 0,-70 C 14,-56 17,-26 0,0 Z" fill="url(#petal-outer)" transform="rotate(270)"/>
+        <path d="M 0,0 C -17,-26 -14,-56 0,-70 C 14,-56 17,-26 0,0 Z" fill="url(#petal-outer)" transform="rotate(315)"/>
+      </g>
+      <g>
+        <path d="M 0,0 C -14,-20 -12,-42 0,-54 C 12,-42 14,-20 0,0 Z" fill="url(#petal-mid)" transform="rotate(22.5)"/>
+        <path d="M 0,0 C -14,-20 -12,-42 0,-54 C 12,-42 14,-20 0,0 Z" fill="url(#petal-mid)" transform="rotate(67.5)"/>
+        <path d="M 0,0 C -14,-20 -12,-42 0,-54 C 12,-42 14,-20 0,0 Z" fill="url(#petal-mid)" transform="rotate(112.5)"/>
+        <path d="M 0,0 C -14,-20 -12,-42 0,-54 C 12,-42 14,-20 0,0 Z" fill="url(#petal-mid)" transform="rotate(157.5)"/>
+        <path d="M 0,0 C -14,-20 -12,-42 0,-54 C 12,-42 14,-20 0,0 Z" fill="url(#petal-mid)" transform="rotate(202.5)"/>
+        <path d="M 0,0 C -14,-20 -12,-42 0,-54 C 12,-42 14,-20 0,0 Z" fill="url(#petal-mid)" transform="rotate(247.5)"/>
+        <path d="M 0,0 C -14,-20 -12,-42 0,-54 C 12,-42 14,-20 0,0 Z" fill="url(#petal-mid)" transform="rotate(292.5)"/>
+        <path d="M 0,0 C -14,-20 -12,-42 0,-54 C 12,-42 14,-20 0,0 Z" fill="url(#petal-mid)" transform="rotate(337.5)"/>
+      </g>
+      <g>
+        <path d="M 0,0 C -10,-14 -8,-28 0,-36 C 8,-28 10,-14 0,0 Z" fill="url(#petal-inner)" transform="rotate(0)"/>
+        <path d="M 0,0 C -10,-14 -8,-28 0,-36 C 8,-28 10,-14 0,0 Z" fill="url(#petal-inner)" transform="rotate(60)"/>
+        <path d="M 0,0 C -10,-14 -8,-28 0,-36 C 8,-28 10,-14 0,0 Z" fill="url(#petal-inner)" transform="rotate(120)"/>
+        <path d="M 0,0 C -10,-14 -8,-28 0,-36 C 8,-28 10,-14 0,0 Z" fill="url(#petal-inner)" transform="rotate(180)"/>
+        <path d="M 0,0 C -10,-14 -8,-28 0,-36 C 8,-28 10,-14 0,0 Z" fill="url(#petal-inner)" transform="rotate(240)"/>
+        <path d="M 0,0 C -10,-14 -8,-28 0,-36 C 8,-28 10,-14 0,0 Z" fill="url(#petal-inner)" transform="rotate(300)"/>
+      </g>
+      <circle cx="0" cy="0" r="11" fill="url(#lotus-core)"/>
+    </g>
+  </g>
+
+  <!-- Lower-left quiet lily pad & blush bud -->
+  <g transform="translate(116, 868)">
+    <ellipse cx="9" cy="12" rx="44" ry="40" fill="#4E6768" opacity="0.12" filter="url(#lotus-shadow)"/>
+    <path d="M 0,0 L 36,-20 A 42,42 0 1,0 40,8 Z" fill="url(#lily-sage)" stroke="#5E836D" stroke-width="0.85" stroke-opacity="0.34"/>
+  </g>
+  <g transform="translate(168, 842) rotate(28)">
+    <path d="M 0,16 C -11,5 -10,-12 0,-21 C 10,-12 11,5 0,16 Z" fill="url(#petal-outer)"/>
+    <path d="M 0,14 C -7,3 -6,-10 0,-18 C 6,-10 7,3 0,14 Z" fill="url(#petal-inner)"/>
+  </g>
+
+  <!-- Calm travertine reading sanctuary down the center chat column -->
+  <rect width="1600" height="1000" fill="url(#light-reading-sanctuary)"/>
+</svg>

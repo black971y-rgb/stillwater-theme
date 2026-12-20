@@ -1,0 +1,374 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Deep moonlit basalt pool floor -->
+    <radialGradient id="pool-base" cx="48%" cy="46%" r="72%">
+      <stop offset="0%" stop-color="#131E28"/>
+      <stop offset="48%" stop-color="#0E161E"/>
+      <stop offset="100%" stop-color="#080D12"/>
+    </radialGradient>
+
+    <!-- Soft moonbeam reflection pool -->
+    <radialGradient id="moon-sheen" cx="24%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#8AD4E6" stop-opacity="0.16"/>
+      <stop offset="45%" stop-color="#5AA2BA" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0D1218" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Secondary lower-right moon reflection -->
+    <radialGradient id="moon-sheen-2" cx="82%" cy="78%" r="38%">
+      <stop offset="0%" stop-color="#76BFD4" stop-opacity="0.11"/>
+      <stop offset="60%" stop-color="#3E7A91" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#0D1218" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Basalt stone slab pattern -->
+    <pattern id="basalt-tiles" width="240" height="240" patternUnits="userSpaceOnUse">
+      <rect width="240" height="240" fill="none"/>
+      <path d="M 0,120 L 240,120 M 120,0 L 120,120 M 40,120 L 40,240 M 200,120 L 200,240"
+            stroke="#5E8096" stroke-width="1" stroke-opacity="0.065"/>
+      <rect x="2" y="2" width="116" height="116" fill="#182530" opacity="0.12"/>
+      <rect x="42" y="122" width="156" height="116" fill="#0B1117" opacity="0.14"/>
+    </pattern>
+
+    <!-- Soft blur filters for water depth & caustics -->
+    <filter id="caustic-blur" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="shadow-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="soft-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Koi gradients -->
+    <linearGradient id="koi-ivory" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#CBD6DF"/>
+      <stop offset="45%" stop-color="#EEF3F6"/>
+      <stop offset="100%" stop-color="#F7F4EE"/>
+    </linearGradient>
+    <linearGradient id="koi-vermilion" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E67155"/>
+      <stop offset="100%" stop-color="#BF4432"/>
+    </linearGradient>
+    <linearGradient id="koi-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B9883C"/>
+      <stop offset="50%" stop-color="#E5BE72"/>
+      <stop offset="100%" stop-color="#F4DBA3"/>
+    </linearGradient>
+    <linearGradient id="koi-fin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EBF2F7" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#8BB8C9" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="koi-gold-fin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F3D99F" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#A67B3A" stop-opacity="0.12"/>
+    </linearGradient>
+    <radialGradient id="lily-dark" cx="35%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#294842"/>
+      <stop offset="65%" stop-color="#19302E"/>
+      <stop offset="100%" stop-color="#0F1F21"/>
+    </radialGradient>
+
+    <!-- Reusable Kohaku Koi symbol (facing right, length ~116) -->
+    <g id="kohaku-koi">
+      <!-- Submerged depth shadow -->
+      <ellipse cx="4" cy="14" rx="48" ry="14" fill="#030609" opacity="0.48" filter="url(#shadow-blur)"/>
+      <!-- Flowing forked tail -->
+      <g class="koi-tail">
+        <path d="M -38,0 C -55,-18 -72,-20 -66,-5 C -60,-1 -56,0 -66,5 C -72,20 -55,18 -38,0 Z" fill="url(#koi-fin)"/>
+        <path d="M -40,0 C -52,-9 -61,-9 -58,-2 M -40,0 C -52,9 -61,9 -58,2" stroke="#D9E8F0" stroke-width="0.9" stroke-opacity="0.45" fill="none"/>
+      </g>
+      <!-- Pectoral fins -->
+      <g class="koi-fin-l">
+        <path d="M 10,-11 C 22,-31 37,-29 30,-11 C 25,-7 16,-7 10,-11 Z" fill="url(#koi-fin)"/>
+      </g>
+      <g class="koi-fin-r">
+        <path d="M 10,11 C 22,31 37,29 30,11 C 25,7 16,7 10,11 Z" fill="url(#koi-fin)"/>
+      </g>
+      <!-- Pelvic fins -->
+      <path d="M -14,-8 C -10,-19 -2,-19 -4,-8 Z" fill="url(#koi-fin)" opacity="0.7"/>
+      <path d="M -14,8 C -10,19 -2,19 -4,8 Z" fill="url(#koi-fin)" opacity="0.7"/>
+      <!-- Fusiform body -->
+      <path d="M 48,0 C 42,-14 18,-17 -6,-12 C -22,-8 -34,-4 -42,0 C -34,4 -22,8 -6,12 C 18,17 42,14 48,0 Z" fill="url(#koi-ivory)"/>
+      <!-- Kohaku vermilion hi markings -->
+      <path d="M 38,-6 C 28,-13 14,-13 7,-6 C 12,2 25,4 37,-2 Z" fill="url(#koi-vermilion)"/>
+      <path d="M 0,-11 C -11,-11 -22,-7 -25,1 C -17,8 -4,7 2,1 C 4,-3 4,-9 0,-11 Z" fill="url(#koi-vermilion)"/>
+      <circle cx="-30" cy="-1.5" r="4.2" fill="#D55740" opacity="0.9"/>
+      <!-- Dorsal ridge highlight -->
+      <path d="M 28,0 C 8,-2 -12,-1 -32,0" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-opacity="0.34" fill="none"/>
+      <!-- Barbels & eyes -->
+      <path d="M 46,-3 Q 53,-7 55,-10 M 46,3 Q 53,7 55,10" stroke="#DCE8F0" stroke-width="1" stroke-opacity="0.6" fill="none"/>
+      <circle cx="38" cy="-6.2" r="1.8" fill="#0B1117"/>
+      <circle cx="38" cy="6.2" r="1.8" fill="#0B1117"/>
+      <circle cx="38.6" cy="-6.7" r="0.6" fill="#BCE3EE"/>
+      <circle cx="38.6" cy="5.7" r="0.6" fill="#BCE3EE"/>
+    </g>
+
+    <!-- Reusable Yamabuki Ogon (Moonlit Gold) Koi -->
+    <g id="gold-koi">
+      <ellipse cx="4" cy="14" rx="44" ry="12.5" fill="#030609" opacity="0.46" filter="url(#shadow-blur)"/>
+      <g class="koi-tail">
+        <path d="M -35,0 C -50,-16 -66,-18 -60,-4 C -55,-1 -52,0 -60,4 C -66,18 -50,16 -35,0 Z" fill="url(#koi-gold-fin)"/>
+      </g>
+      <g class="koi-fin-l">
+        <path d="M 8,-10 C 19,-27 33,-26 27,-10 C 22,-6 14,-6 8,-10 Z" fill="url(#koi-gold-fin)"/>
+      </g>
+      <g class="koi-fin-r">
+        <path d="M 8,10 C 19,27 33,26 27,10 C 22,6 14,6 8,10 Z" fill="url(#koi-gold-fin)"/>
+      </g>
+      <path d="M 44,0 C 38,-13 16,-15 -6,-11 C -20,-7 -31,-3.5 -38,0 C -31,3.5 -20,7 -6,11 C 16,15 38,13 44,0 Z" fill="url(#koi-gold)"/>
+      <path d="M 30,-4 C 14,-9 -8,-7 -24,-2 C -10,4 14,5 30,-4 Z" fill="#F8E7B9" opacity="0.32"/>
+      <path d="M 24,0 C 6,-1.5 -10,-1 -28,0" stroke="#FFF6D8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.42" fill="none"/>
+      <circle cx="34.5" cy="-5.5" r="1.6" fill="#13191F"/>
+      <circle cx="34.5" cy="5.5" r="1.6" fill="#13191F"/>
+    </g>
+
+    <!-- Reusable Tancho / Showa Koi -->
+    <g id="tancho-koi">
+      <ellipse cx="3" cy="12" rx="38" ry="11" fill="#030609" opacity="0.44" filter="url(#shadow-blur)"/>
+      <g class="koi-tail">
+        <path d="M -30,0 C -44,-14 -56,-15 -51,-3 C -47,-1 -45,0 -51,3 C -56,15 -44,14 -30,0 Z" fill="url(#koi-fin)"/>
+      </g>
+      <g class="koi-fin-l">
+        <path d="M 7,-9 C 16,-23 28,-22 23,-9 Z" fill="url(#koi-fin)"/>
+      </g>
+      <g class="koi-fin-r">
+        <path d="M 7,9 C 16,23 28,22 23,9 Z" fill="url(#koi-fin)"/>
+      </g>
+      <path d="M 38,0 C 33,-11 14,-13 -5,-9.5 C -18,-6 -27,-3 -33,0 C -27,3 -18,6 -5,9.5 C 14,13 33,11 38,0 Z" fill="url(#koi-ivory)"/>
+      <!-- Tancho crown & sumi ink accents -->
+      <circle cx="24" cy="0" r="5.2" fill="url(#koi-vermilion)"/>
+      <path d="M 4,-8 C -4,-9 -10,-5 -8,0 C -3,2 4,-2 4,-8 Z" fill="#1A2530" opacity="0.82"/>
+      <path d="M -12,4 C -19,6 -24,3 -22,-1 C -17,-3 -11,0 -12,4 Z" fill="#1A2530" opacity="0.75"/>
+      <circle cx="30" cy="-4.8" r="1.4" fill="#0B1117"/>
+      <circle cx="30" cy="4.8" r="1.4" fill="#0B1117"/>
+    </g>
+  </defs>
+
+  <style>
+    .caustics-a {
+      animation: driftA 26s ease-in-out infinite alternate;
+      transform-origin: 800px 500px;
+    }
+    .caustics-b {
+      animation: driftB 34s ease-in-out infinite alternate;
+      transform-origin: 800px 500px;
+    }
+    @keyframes driftA {
+      0%   { transform: translate(-24px, -16px) scale(1.02) rotate(-0.8deg); opacity: 0.72; }
+      50%  { transform: translate(18px, 12px) scale(1.06) rotate(0.6deg); opacity: 0.92; }
+      100% { transform: translate(32px, -10px) scale(1.03) rotate(1.1deg); opacity: 0.76; }
+    }
+    @keyframes driftB {
+      0%   { transform: translate(26px, 14px) scale(1.04) rotate(0.9deg); opacity: 0.65; }
+      50%  { transform: translate(-18px, -12px) scale(1.01) rotate(-0.5deg); opacity: 0.85; }
+      100% { transform: translate(-28px, 18px) scale(1.05) rotate(-1.0deg); opacity: 0.68; }
+    }
+
+    .koi-tail {
+      transform-origin: -34px 0px;
+      animation: tailSway 3.8s ease-in-out infinite;
+    }
+    .koi-fin-l {
+      transform-origin: 12px -10px;
+      animation: finFanL 4.4s ease-in-out infinite;
+    }
+    .koi-fin-r {
+      transform-origin: 12px 10px;
+      animation: finFanR 4.4s ease-in-out infinite;
+    }
+    @keyframes tailSway {
+      0%, 100% { transform: rotate(-9deg); }
+      50%      { transform: rotate(9deg); }
+    }
+    @keyframes finFanL {
+      0%, 100% { transform: rotate(0deg); }
+      50%      { transform: rotate(-10deg); }
+    }
+    @keyframes finFanR {
+      0%, 100% { transform: rotate(0deg); }
+      50%      { transform: rotate(10deg); }
+    }
+
+    /* Smooth closed-loop swimming orbits */
+    .swim-1 {
+      offset-path: path("M 180,220 C 380,100 680,140 820,270 C 960,400 720,640 440,680 C 180,720 60,440 180,220 Z");
+      offset-rotate: auto;
+      animation: swimLoop 48s linear infinite;
+    }
+    .swim-2 {
+      offset-path: path("M 1340,760 C 1100,880 860,810 830,640 C 800,480 1050,360 1280,410 C 1480,455 1520,660 1340,760 Z");
+      offset-rotate: auto;
+      animation: swimLoop 54s linear infinite;
+      animation-delay: -18s;
+    }
+    .swim-3 {
+      offset-path: path("M 1220,160 C 1420,175 1500,320 1380,420 C 1260,520 1040,420 1020,280 C 1005,175 1090,150 1220,160 Z");
+      offset-rotate: auto;
+      animation: swimLoop 42s linear infinite;
+      animation-delay: -9s;
+    }
+    .swim-4 {
+      offset-path: path("M 260,840 C 440,910 660,880 700,770 C 740,660 520,580 320,640 C 140,695 110,780 260,840 Z");
+      offset-rotate: auto;
+      animation: swimLoop 44s linear infinite;
+      animation-delay: -27s;
+    }
+    @keyframes swimLoop {
+      from { offset-distance: 0%; }
+      to   { offset-distance: 100%; }
+    }
+
+    /* Expanding concentric water ripples */
+    .ripple-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      opacity: 0;
+    }
+    .r1-a { animation: rippleExpand 12s cubic-bezier(0.22, 0.61, 0.36, 1) infinite; }
+    .r1-b { animation: rippleExpand 12s cubic-bezier(0.22, 0.61, 0.36, 1) 1.4s infinite; }
+    .r2-a { animation: rippleExpand 15s cubic-bezier(0.22, 0.61, 0.36, 1) 4s infinite; }
+    .r2-b { animation: rippleExpand 15s cubic-bezier(0.22, 0.61, 0.36, 1) 5.6s infinite; }
+    .r3-a { animation: rippleExpand 13.5s cubic-bezier(0.22, 0.61, 0.36, 1) 7.5s infinite; }
+    .r3-b { animation: rippleExpand 13.5s cubic-bezier(0.22, 0.61, 0.36, 1) 9.0s infinite; }
+    .r4-a { animation: rippleExpand 16s cubic-bezier(0.22, 0.61, 0.36, 1) 2.2s infinite; }
+    @keyframes rippleExpand {
+      0%   { transform: scale(0.18); opacity: 0; }
+      10%  { opacity: 0.32; }
+      65%  { opacity: 0.12; }
+      100% { transform: scale(1.65); opacity: 0; }
+    }
+
+    .pad-float {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: padBreathe 14s ease-in-out infinite alternate;
+    }
+    @keyframes padBreathe {
+      0%   { transform: translate(0px, 0px) rotate(-1.5deg); }
+      100% { transform: translate(5px, -4px) rotate(1.8deg); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .caustics-a, .caustics-b, .koi-tail, .koi-fin-l, .koi-fin-r,
+      .swim-1, .swim-2, .swim-3, .swim-4, .ripple-ring, .pad-float {
+        animation: none !important;
+      }
+      .swim-1 { offset-distance: 14%; }
+      .swim-2 { offset-distance: 62%; }
+      .swim-3 { offset-distance: 28%; }
+      .swim-4 { offset-distance: 45%; }
+      .r1-a, .r2-a, .r3-a { opacity: 0.18; transform: scale(0.85); }
+    }
+  </style>
+
+  <!-- 1. Basalt Reflecting Pool Floor -->
+  <rect width="1600" height="1000" fill="url(#pool-base)"/>
+  <rect width="1600" height="1000" fill="url(#basalt-tiles)"/>
+
+  <!-- Recessed basalt pool coping ledges along outer edges -->
+  <rect x="28" y="28" width="1544" height="944" rx="18" fill="none" stroke="#6E99AE" stroke-width="1.2" stroke-opacity="0.14"/>
+  <rect x="44" y="44" width="1512" height="912" rx="12" fill="none" stroke="#04070A" stroke-width="16" stroke-opacity="0.28"/>
+
+  <!-- Submerged dark volcanic river pebbles along banks -->
+  <g opacity="0.58">
+    <ellipse cx="110" cy="145" rx="34" ry="22" transform="rotate(-18 110 145)" fill="#16212B"/>
+    <ellipse cx="152" cy="118" rx="22" ry="15" transform="rotate(14 152 118)" fill="#1B2935"/>
+    <ellipse cx="86" cy="195" rx="19" ry="13" transform="rotate(24 86 195)" fill="#131D26"/>
+    <ellipse cx="1475" cy="835" rx="42" ry="26" transform="rotate(22 1475 835)" fill="#17232E"/>
+    <ellipse cx="1420" cy="878" rx="28" ry="18" transform="rotate(-12 1420 878)" fill="#1D2B38"/>
+    <ellipse cx="1518" cy="780" rx="20" ry="14" transform="rotate(-28 1518 780)" fill="#131E27"/>
+    <ellipse cx="1468" cy="136" rx="30" ry="20" transform="rotate(16 1468 136)" fill="#16222C"/>
+    <ellipse cx="140" cy="872" rx="36" ry="21" transform="rotate(-15 140 872)" fill="#17232D"/>
+    <ellipse cx="195" cy="898" rx="21" ry="14" transform="rotate(19 195 898)" fill="#1B2A36"/>
+  </g>
+
+  <!-- 2. Soft Moonlit Caustic Light Webs -->
+  <g class="caustics-a" filter="url(#caustic-blur)">
+    <path d="M 80,180 Q 260,90 420,210 T 790,180 T 1180,250 T 1520,160" fill="none" stroke="#85D2E6" stroke-width="18" stroke-opacity="0.065"/>
+    <path d="M 120,420 Q 340,320 560,440 T 1010,390 T 1460,490" fill="none" stroke="#A6E0F0" stroke-width="14" stroke-opacity="0.055"/>
+    <path d="M 160,720 Q 410,630 670,760 T 1140,710 T 1510,810" fill="none" stroke="#7BC8D6" stroke-width="16" stroke-opacity="0.06"/>
+    <ellipse cx="320" cy="240" rx="185" ry="72" transform="rotate(-14 320 240)" fill="none" stroke="#B6E6F4" stroke-width="9" stroke-opacity="0.065"/>
+    <ellipse cx="1230" cy="690" rx="210" ry="84" transform="rotate(12 1230 690)" fill="none" stroke="#85D2E6" stroke-width="10" stroke-opacity="0.06"/>
+    <ellipse cx="1190" cy="270" rx="160" ry="62" transform="rotate(-18 1190 270)" fill="none" stroke="#9ADBEF" stroke-width="8" stroke-opacity="0.055"/>
+  </g>
+  <g class="caustics-b" filter="url(#caustic-blur)">
+    <path d="M 240,60 Q 310,310 210,560 T 340,940" fill="none" stroke="#85D2E6" stroke-width="14" stroke-opacity="0.055"/>
+    <path d="M 1310,70 Q 1210,340 1350,600 T 1240,940" fill="none" stroke="#9EDCF0" stroke-width="14" stroke-opacity="0.05"/>
+    <ellipse cx="440" cy="760" rx="190" ry="68" transform="rotate(15 440 760)" fill="none" stroke="#8AD4E6" stroke-width="9" stroke-opacity="0.055"/>
+    <ellipse cx="780" cy="190" rx="230" ry="76" transform="rotate(-6 780 190)" fill="none" stroke="#B8E7F5" stroke-width="8" stroke-opacity="0.045"/>
+  </g>
+
+  <!-- Moonbeam surface sheen -->
+  <rect width="1600" height="1000" fill="url(#moon-sheen)"/>
+  <rect width="1600" height="1000" fill="url(#moon-sheen-2)"/>
+
+  <!-- 3. Gently Swimming Koi -->
+  <g opacity="0.92">
+    <g class="swim-1">
+      <use href="#kohaku-koi" transform="scale(1.12)"/>
+    </g>
+    <g class="swim-2">
+      <use href="#gold-koi" transform="scale(0.96)"/>
+    </g>
+    <g class="swim-3">
+      <use href="#tancho-koi" transform="scale(0.88)"/>
+    </g>
+    <g class="swim-4">
+      <use href="#kohaku-koi" transform="scale(0.76)"/>
+    </g>
+  </g>
+
+  <!-- 4. Expanding Water Ripples -->
+  <g fill="none">
+    <g transform="translate(390, 260)">
+      <circle class="ripple-ring r1-a" cx="0" cy="0" r="88" stroke="#9CE0F0" stroke-width="1.35"/>
+      <circle class="ripple-ring r1-b" cx="0" cy="0" r="88" stroke="#7BC8D6" stroke-width="0.95"/>
+    </g>
+    <g transform="translate(1210, 680)">
+      <circle class="ripple-ring r2-a" cx="0" cy="0" r="102" stroke="#9CE0F0" stroke-width="1.3"/>
+      <circle class="ripple-ring r2-b" cx="0" cy="0" r="102" stroke="#7BC8D6" stroke-width="0.9"/>
+    </g>
+    <g transform="translate(1260, 240)">
+      <circle class="ripple-ring r3-a" cx="0" cy="0" r="76" stroke="#B2E6F4" stroke-width="1.2"/>
+      <circle class="ripple-ring r3-b" cx="0" cy="0" r="76" stroke="#7BC8D6" stroke-width="0.85"/>
+    </g>
+    <g transform="translate(330, 770)">
+      <circle class="ripple-ring r4-a" cx="0" cy="0" r="84" stroke="#8AD4E6" stroke-width="1.25"/>
+    </g>
+  </g>
+
+  <!-- 5. Floating Moonlit Waterlily Pads (framed away from center) -->
+  <g class="pad-float">
+    <!-- Upper-left pad cluster -->
+    <g transform="translate(132, 134)">
+      <ellipse cx="6" cy="10" rx="58" ry="54" fill="#030608" opacity="0.42" filter="url(#shadow-blur)"/>
+      <path d="M 0,0 L 50,-22 A 54,54 0 1,0 54,6 Z" fill="url(#lily-dark)" stroke="#487570" stroke-width="1.1" stroke-opacity="0.42"/>
+      <path d="M 0,0 L -36,-24 M 0,0 L -42,10 M 0,0 L -18,40 M 0,0 L 18,42 M 0,0 L 12,-42" stroke="#629992" stroke-width="0.8" stroke-opacity="0.28"/>
+      <circle cx="-18" cy="-14" r="2.2" fill="#BBE6F2" opacity="0.55" filter="url(#soft-glow)"/>
+    </g>
+    <g transform="translate(214, 96)">
+      <ellipse cx="4" cy="7" rx="30" ry="28" fill="#030608" opacity="0.38" filter="url(#shadow-blur)"/>
+      <path d="M 0,0 L 22,18 A 28,28 0 1,0 28,-4 Z" fill="url(#lily-dark)" stroke="#487570" stroke-width="0.9" stroke-opacity="0.35"/>
+    </g>
+  </g>
+
+  <g class="pad-float" style="animation-delay: -6s;">
+    <!-- Bottom-right pad cluster -->
+    <g transform="translate(1464, 862)">
+      <ellipse cx="6" cy="10" rx="64" ry="60" fill="#030608" opacity="0.45" filter="url(#shadow-blur)"/>
+      <path d="M 0,0 L -56,-14 A 58,58 0 1,1 -44,34 Z" fill="url(#lily-dark)" stroke="#4A7A75" stroke-width="1.1" stroke-opacity="0.4"/>
+      <path d="M 0,0 L 38,-26 M 0,0 L 46,8 M 0,0 L 22,42 M 0,0 L -16,-44" stroke="#67A19A" stroke-width="0.8" stroke-opacity="0.26"/>
+      <circle cx="22" cy="-16" r="2.4" fill="#C4EAF5" opacity="0.5" filter="url(#soft-glow)"/>
+    </g>
+    <g transform="translate(1386, 908)">
+      <ellipse cx="4" cy="7" rx="32" ry="30" fill="#030608" opacity="0.38" filter="url(#shadow-blur)"/>
+      <path d="M 0,0 L -24,-18 A 30,30 0 1,1 -28,6 Z" fill="url(#lily-dark)" stroke="#4A7A75" stroke-width="0.9" stroke-opacity="0.34"/>
+    </g>
+  </g>
+</svg>

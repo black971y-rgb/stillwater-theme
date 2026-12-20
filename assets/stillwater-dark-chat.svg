@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Deep moonlit basalt floor -->
+    <radialGradient id="chat-pool-base" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#0E151C"/>
+      <stop offset="62%" stop-color="#0B1117"/>
+      <stop offset="100%" stop-color="#070B10"/>
+    </radialGradient>
+
+    <!-- Calm reading column sanctuary veil -->
+    <linearGradient id="reading-sanctuary" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1218" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#0D1218" stop-opacity="0.62"/>
+      <stop offset="30%" stop-color="#0D1218" stop-opacity="0.88"/>
+      <stop offset="70%" stop-color="#0D1218" stop-opacity="0.88"/>
+      <stop offset="82%" stop-color="#0D1218" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#0D1218" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="caustic-blur" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="shadow-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+
+    <linearGradient id="koi-ivory" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C6D2DC"/>
+      <stop offset="48%" stop-color="#EAEFF3"/>
+      <stop offset="100%" stop-color="#F4F1EB"/>
+    </linearGradient>
+    <linearGradient id="koi-vermilion" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E26D52"/>
+      <stop offset="100%" stop-color="#BA4230"/>
+    </linearGradient>
+    <linearGradient id="koi-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B0813A"/>
+      <stop offset="55%" stop-color="#E0B96D"/>
+      <stop offset="100%" stop-color="#EFD49B"/>
+    </linearGradient>
+    <linearGradient id="koi-fin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E3EEF5" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#7EAAB9" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="koi-gold-fin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EED49B" stop-opacity="0.56"/>
+      <stop offset="100%" stop-color="#9A7236" stop-opacity="0.1"/>
+    </linearGradient>
+    <radialGradient id="lily-dark" cx="35%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#25423D"/>
+      <stop offset="70%" stop-color="#152A29"/>
+      <stop offset="100%" stop-color="#0D1B1D"/>
+    </radialGradient>
+
+    <g id="edge-kohaku">
+      <ellipse cx="4" cy="13" rx="44" ry="12.5" fill="#030508" opacity="0.44" filter="url(#shadow-blur)"/>
+      <g class="koi-tail">
+        <path d="M -35,0 C -50,-16 -64,-18 -59,-4 C -54,-1 -51,0 -59,4 C -64,18 -50,16 -35,0 Z" fill="url(#koi-fin)"/>
+      </g>
+      <g class="koi-fin-l">
+        <path d="M 8,-10 C 19,-27 32,-25 26,-10 Z" fill="url(#koi-fin)"/>
+      </g>
+      <g class="koi-fin-r">
+        <path d="M 8,10 C 19,27 32,25 26,10 Z" fill="url(#koi-fin)"/>
+      </g>
+      <path d="M 44,0 C 38,-13 16,-15 -6,-11 C -20,-7 -31,-3.5 -38,0 C -31,3.5 -20,7 -6,11 C 16,15 38,13 44,0 Z" fill="url(#koi-ivory)"/>
+      <path d="M 34,-5 C 24,-12 12,-12 6,-5 C 11,2 22,4 33,-2 Z" fill="url(#koi-vermilion)"/>
+      <path d="M -2,-9.5 C -11,-10 -20,-6 -22,1 C -15,7 -4,6 1,1 Z" fill="url(#koi-vermilion)"/>
+      <circle cx="35" cy="-5.4" r="1.5" fill="#0B1117"/>
+      <circle cx="35" cy="5.4" r="1.5" fill="#0B1117"/>
+    </g>
+
+    <g id="edge-gold">
+      <ellipse cx="4" cy="12" rx="40" ry="11.5" fill="#030508" opacity="0.42" filter="url(#shadow-blur)"/>
+      <g class="koi-tail">
+        <path d="M -32,0 C -46,-14 -59,-16 -54,-4 C -49,-1 -47,0 -54,4 C -59,16 -46,14 -32,0 Z" fill="url(#koi-gold-fin)"/>
+      </g>
+      <g class="koi-fin-l">
+        <path d="M 7,-9 C 17,-24 29,-23 24,-9 Z" fill="url(#koi-gold-fin)"/>
+      </g>
+      <g class="koi-fin-r">
+        <path d="M 7,9 C 17,24 29,23 24,9 Z" fill="url(#koi-gold-fin)"/>
+      </g>
+      <path d="M 40,0 C 34,-12 14,-14 -5,-10 C -18,-6.5 -28,-3 -35,0 C -28,3 -18,6.5 -5,10 C 14,14 34,12 40,0 Z" fill="url(#koi-gold)"/>
+      <circle cx="31.5" cy="-5" r="1.4" fill="#13191F"/>
+      <circle cx="31.5" cy="5" r="1.4" fill="#13191F"/>
+    </g>
+  </defs>
+
+  <style>
+    .caustics-edge {
+      animation: driftEdge 30s ease-in-out infinite alternate;
+      transform-origin: 800px 500px;
+    }
+    @keyframes driftEdge {
+      0%   { transform: translate(-16px, -12px) scale(1.01); opacity: 0.65; }
+      100% { transform: translate(16px, 14px) scale(1.04); opacity: 0.85; }
+    }
+
+    .koi-tail {
+      transform-origin: -32px 0px;
+      animation: tailSway 4.2s ease-in-out infinite;
+    }
+    .koi-fin-l { transform-origin: 10px -9px; animation: finL 4.8s ease-in-out infinite; }
+    .koi-fin-r { transform-origin: 10px 9px; animation: finR 4.8s ease-in-out infinite; }
+    @keyframes tailSway {
+      0%, 100% { transform: rotate(-8deg); }
+      50%      { transform: rotate(8deg); }
+    }
+    @keyframes finL { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-9deg); } }
+    @keyframes finR { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(9deg); } }
+
+    /* Left-margin and right-margin serene koi loops — never cross center reading column */
+    .swim-left {
+      offset-path: path("M 135,190 C 235,280 245,510 180,740 C 125,905 45,820 58,560 C 68,360 72,135 135,190 Z");
+      offset-rotate: auto;
+      animation: swimLoop 52s linear infinite;
+    }
+    .swim-right {
+      offset-path: path("M 1465,810 C 1360,715 1350,480 1415,260 C 1470,95 1550,185 1538,445 C 1528,645 1525,865 1465,810 Z");
+      offset-rotate: auto;
+      animation: swimLoop 56s linear infinite;
+      animation-delay: -22s;
+    }
+    @keyframes swimLoop {
+      from { offset-distance: 0%; }
+      to   { offset-distance: 100%; }
+    }
+
+    .ripple-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      opacity: 0;
+    }
+    .rl-1 { animation: rippleExpand 14s cubic-bezier(0.22, 0.61, 0.36, 1) infinite; }
+    .rl-2 { animation: rippleExpand 14s cubic-bezier(0.22, 0.61, 0.36, 1) 1.6s infinite; }
+    .rr-1 { animation: rippleExpand 16s cubic-bezier(0.22, 0.61, 0.36, 1) 5.5s infinite; }
+    .rr-2 { animation: rippleExpand 16s cubic-bezier(0.22, 0.61, 0.36, 1) 7.1s infinite; }
+    @keyframes rippleExpand {
+      0%   { transform: scale(0.2); opacity: 0; }
+      12%  { opacity: 0.26; }
+      68%  { opacity: 0.1; }
+      100% { transform: scale(1.6); opacity: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .caustics-edge, .koi-tail, .koi-fin-l, .koi-fin-r,
+      .swim-left, .swim-right, .ripple-ring {
+        animation: none !important;
+      }
+      .swim-left { offset-distance: 28%; }
+      .swim-right { offset-distance: 36%; }
+      .rl-1, .rr-1 { opacity: 0.14; transform: scale(0.85); }
+    }
+  </style>
+
+  <!-- Base moonlit basalt pool -->
+  <rect width="1600" height="1000" fill="url(#chat-pool-base)"/>
+
+  <!-- Subtle outer basalt coping line -->
+  <rect x="20" y="20" width="1560" height="960" rx="14" fill="none" stroke="#6E99AE" stroke-width="1" stroke-opacity="0.1"/>
+
+  <!-- Edge-framed moonlit caustics (left & right channels only) -->
+  <g class="caustics-edge" filter="url(#caustic-blur)">
+    <ellipse cx="145" cy="270" rx="120" ry="210" transform="rotate(-12 145 270)" fill="none" stroke="#85D2E6" stroke-width="11" stroke-opacity="0.06"/>
+    <ellipse cx="170" cy="740" rx="115" ry="180" transform="rotate(14 170 740)" fill="none" stroke="#9ADBEF" stroke-width="9" stroke-opacity="0.055"/>
+    <ellipse cx="1455" cy="260" rx="118" ry="195" transform="rotate(10 1455 260)" fill="none" stroke="#85D2E6" stroke-width="10" stroke-opacity="0.055"/>
+    <ellipse cx="1430" cy="730" rx="124" ry="205" transform="rotate(-13 1430 730)" fill="none" stroke="#9EDCF0" stroke-width="11" stroke-opacity="0.06"/>
+  </g>
+
+  <!-- Submerged outer-bank pebbles -->
+  <g opacity="0.48">
+    <ellipse cx="78" cy="148" rx="30" ry="18" transform="rotate(-22 78 148)" fill="#16222C"/>
+    <ellipse cx="95" cy="856" rx="34" ry="20" transform="rotate(16 95 856)" fill="#16222C"/>
+    <ellipse cx="1512" cy="170" rx="28" ry="19" transform="rotate(20 1512 170)" fill="#16222C"/>
+    <ellipse cx="1505" cy="842" rx="36" ry="22" transform="rotate(-14 1505 842)" fill="#16222C"/>
+  </g>
+
+  <!-- Edge-patrolling koi -->
+  <g opacity="0.82">
+    <g class="swim-left">
+      <use href="#edge-kohaku" transform="scale(0.92)"/>
+    </g>
+    <g class="swim-right">
+      <use href="#edge-gold" transform="scale(0.9)"/>
+    </g>
+  </g>
+
+  <!-- Expanding edge ripples -->
+  <g fill="none">
+    <g transform="translate(175, 420)">
+      <circle class="ripple-ring rl-1" cx="0" cy="0" r="78" stroke="#9CE0F0" stroke-width="1.2"/>
+      <circle class="ripple-ring rl-2" cx="0" cy="0" r="78" stroke="#7BC8D6" stroke-width="0.85"/>
+    </g>
+    <g transform="translate(1425, 590)">
+      <circle class="ripple-ring rr-1" cx="0" cy="0" r="82" stroke="#9CE0F0" stroke-width="1.2"/>
+      <circle class="ripple-ring rr-2" cx="0" cy="0" r="82" stroke="#7BC8D6" stroke-width="0.85"/>
+    </g>
+  </g>
+
+  <!-- Corner dark lily pads -->
+  <g transform="translate(96, 98)">
+    <ellipse cx="5" cy="8" rx="48" ry="44" fill="#030508" opacity="0.38" filter="url(#shadow-blur)"/>
+    <path d="M 0,0 L 40,-18 A 44,44 0 1,0 44,5 Z" fill="url(#lily-dark)" stroke="#487570" stroke-width="1" stroke-opacity="0.35"/>
+  </g>
+  <g transform="translate(1504, 896)">
+    <ellipse cx="5" cy="8" rx="52" ry="48" fill="#030508" opacity="0.4" filter="url(#shadow-blur)"/>
+    <path d="M 0,0 L -46,-12 A 48,48 0 1,1 -36,28 Z" fill="url(#lily-dark)" stroke="#487570" stroke-width="1" stroke-opacity="0.35"/>
+  </g>
+
+  <!-- Calm reading sanctuary veil down the center chat column -->
+  <rect width="1600" height="1000" fill="url(#reading-sanctuary)"/>
+</svg>

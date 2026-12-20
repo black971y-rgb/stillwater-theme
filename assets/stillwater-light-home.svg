@@ -1,0 +1,431 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Sunlit travertine reflecting pool base -->
+    <radialGradient id="travertine-base" cx="46%" cy="42%" r="74%">
+      <stop offset="0%" stop-color="#F7F3EB"/>
+      <stop offset="52%" stop-color="#EFE8DB"/>
+      <stop offset="100%" stop-color="#E4DAC9"/>
+    </radialGradient>
+
+    <!-- Shallow crystal-clear sunlit water aqua tint -->
+    <radialGradient id="water-wash" cx="56%" cy="48%" r="64%">
+      <stop offset="0%" stop-color="#CBE7E5" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#D8ECEA" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#E4DAC9" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Warm upper-left sunbeam glow -->
+    <radialGradient id="sun-glow" cx="22%" cy="16%" r="48%">
+      <stop offset="0%" stop-color="#FFFDF7" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#FFF6E5" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F6F2EA" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle blush lotus glow halo -->
+    <radialGradient id="lotus-halo" cx="80%" cy="22%" r="28%">
+      <stop offset="0%" stop-color="#F2B8C6" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#E8A9B8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#F6F2EA" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Travertine limestone slab seam pattern -->
+    <pattern id="travertine-slabs" width="280" height="220" patternUnits="userSpaceOnUse">
+      <rect width="280" height="220" fill="none"/>
+      <path d="M 0,110 L 280,110 M 140,0 L 140,110 M 55,110 L 55,220 M 225,110 L 225,220"
+            stroke="#9C8D79" stroke-width="1" stroke-opacity="0.14"/>
+      <path d="M 18,34 Q 72,28 118,38 M 162,74 Q 210,68 258,76 M 74,158 Q 134,152 198,164"
+            stroke="#B6A893" stroke-width="1.4" stroke-opacity="0.1" fill="none"/>
+      <rect x="2" y="2" width="136" height="106" fill="#FAF6EE" opacity="0.2"/>
+      <rect x="57" y="112" width="166" height="106" fill="#E6DDCC" opacity="0.14"/>
+    </pattern>
+
+    <!-- Soft optical filters -->
+    <filter id="caustic-blur" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <filter id="floor-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5.5"/>
+    </filter>
+    <filter id="lotus-shadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+
+    <!-- Sunlit Koi gradients -->
+    <linearGradient id="l-koi-ivory" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EFE7DC"/>
+      <stop offset="50%" stop-color="#FBF8F2"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="l-koi-vermilion" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E46546"/>
+      <stop offset="100%" stop-color="#BC422B"/>
+    </linearGradient>
+    <linearGradient id="l-koi-blush" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DF7382"/>
+      <stop offset="100%" stop-color="#B84B5F"/>
+    </linearGradient>
+    <linearGradient id="l-koi-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C98A36"/>
+      <stop offset="52%" stop-color="#E7B156"/>
+      <stop offset="100%" stop-color="#F6D58B"/>
+    </linearGradient>
+    <linearGradient id="l-koi-fin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#C9D8D6" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="l-koi-gold-fin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8DDA2" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#D4A45B" stop-opacity="0.16"/>
+    </linearGradient>
+
+    <!-- Blush Lotus petal & sage lily pad gradients -->
+    <linearGradient id="petal-outer" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#C9647A"/>
+      <stop offset="48%" stop-color="#EA9FB0"/>
+      <stop offset="92%" stop-color="#FBE4EA"/>
+      <stop offset="100%" stop-color="#FFF4F7"/>
+    </linearGradient>
+    <linearGradient id="petal-mid" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#D9788F"/>
+      <stop offset="52%" stop-color="#F2B8C6"/>
+      <stop offset="100%" stop-color="#FFF5F8"/>
+    </linearGradient>
+    <linearGradient id="petal-inner" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#E598AA"/>
+      <stop offset="55%" stop-color="#F9D5DE"/>
+      <stop offset="100%" stop-color="#FFFAFB"/>
+    </linearGradient>
+    <radialGradient id="lotus-core" cx="45%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#F5CF74"/>
+      <stop offset="68%" stop-color="#D79A38"/>
+      <stop offset="100%" stop-color="#B07420"/>
+    </radialGradient>
+    <radialGradient id="lily-sage" cx="38%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#9BBAA4"/>
+      <stop offset="62%" stop-color="#769A83"/>
+      <stop offset="100%" stop-color="#587D67"/>
+    </radialGradient>
+    <radialGradient id="lily-sage-2" cx="40%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#A8C4AF"/>
+      <stop offset="65%" stop-color="#80A38B"/>
+      <stop offset="100%" stop-color="#61856F"/>
+    </radialGradient>
+
+    <!-- Sunlit Kohaku Koi with offset water-floor shadow -->
+    <g id="sun-kohaku">
+      <!-- Refracted pool-floor cast shadow -->
+      <g transform="translate(16, 22)" opacity="0.22" filter="url(#floor-shadow)">
+        <path d="M 46,0 C 40,-14 16,-16 -6,-11 C -22,-8 -34,-4 -42,0 C -34,4 -22,8 -6,11 C 16,16 40,14 46,0 Z" fill="#4E686B"/>
+        <path d="M -38,0 C -55,-16 -70,-18 -64,-4 C -58,-1 -56,0 -64,4 C -70,18 -55,16 -38,0 Z" fill="#4E686B"/>
+      </g>
+      <g class="koi-tail">
+        <path d="M -38,0 C -55,-18 -72,-20 -66,-5 C -60,-1 -56,0 -66,5 C -72,20 -55,18 -38,0 Z" fill="url(#l-koi-fin)" stroke="#D9D3C7" stroke-width="0.6" stroke-opacity="0.5"/>
+      </g>
+      <g class="koi-fin-l">
+        <path d="M 10,-11 C 22,-31 37,-29 30,-11 C 25,-7 16,-7 10,-11 Z" fill="url(#l-koi-fin)"/>
+      </g>
+      <g class="koi-fin-r">
+        <path d="M 10,11 C 22,31 37,29 30,11 C 25,7 16,7 10,11 Z" fill="url(#l-koi-fin)"/>
+      </g>
+      <path d="M -14,-8 C -10,-19 -2,-19 -4,-8 Z" fill="url(#l-koi-fin)" opacity="0.72"/>
+      <path d="M -14,8 C -10,19 -2,19 -4,8 Z" fill="url(#l-koi-fin)" opacity="0.72"/>
+      <!-- Body -->
+      <path d="M 48,0 C 42,-14 18,-17 -6,-12 C -22,-8 -34,-4 -42,0 C -34,4 -22,8 -6,12 C 18,17 42,14 48,0 Z" fill="url(#l-koi-ivory)" stroke="#D7CEBF" stroke-width="0.7"/>
+      <path d="M 38,-6 C 28,-13 14,-13 7,-6 C 12,2 25,4 37,-2 Z" fill="url(#l-koi-vermilion)"/>
+      <path d="M 0,-11 C -11,-11 -22,-7 -25,1 C -17,8 -4,7 2,1 C 4,-3 4,-9 0,-11 Z" fill="url(#l-koi-vermilion)"/>
+      <circle cx="-30" cy="-1.5" r="4" fill="#D5573C"/>
+      <path d="M 28,0 C 8,-2 -12,-1 -32,0" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-opacity="0.5" fill="none"/>
+      <circle cx="38" cy="-6.2" r="1.7" fill="#23292E"/>
+      <circle cx="38" cy="6.2" r="1.7" fill="#23292E"/>
+    </g>
+
+    <!-- Sunlit Blush-Calico Koi -->
+    <g id="sun-blush-koi">
+      <g transform="translate(14, 19)" opacity="0.2" filter="url(#floor-shadow)">
+        <path d="M 40,0 C 34,-12 14,-14 -5,-10 C -18,-6.5 -28,-3 -35,0 C -28,3 -18,6.5 -5,10 C 14,14 34,12 40,0 Z" fill="#4E686B"/>
+      </g>
+      <g class="koi-tail">
+        <path d="M -32,0 C -47,-15 -60,-16 -55,-4 C -50,-1 -47,0 -55,4 C -60,16 -47,15 -32,0 Z" fill="url(#l-koi-fin)"/>
+      </g>
+      <g class="koi-fin-l">
+        <path d="M 8,-9 C 18,-25 30,-24 24,-9 Z" fill="url(#l-koi-fin)"/>
+      </g>
+      <g class="koi-fin-r">
+        <path d="M 8,9 C 18,25 30,24 24,9 Z" fill="url(#l-koi-fin)"/>
+      </g>
+      <path d="M 40,0 C 34,-12 14,-14 -5,-10 C -18,-6.5 -28,-3 -35,0 C -28,3 -18,6.5 -5,10 C 14,14 34,12 40,0 Z" fill="url(#l-koi-ivory)" stroke="#D8CFC2" stroke-width="0.65"/>
+      <path d="M 28,-5 C 18,-11 6,-10 1,-4 C 6,3 19,3 28,-5 Z" fill="url(#l-koi-blush)"/>
+      <path d="M -8,3 C -17,6 -24,2 -23,-3 C -15,-6 -7,-2 -8,3 Z" fill="url(#l-koi-blush)" opacity="0.88"/>
+      <circle cx="8" cy="5" r="3" fill="#3B454B" opacity="0.72"/>
+      <circle cx="-12" cy="-5" r="2.4" fill="#3B454B" opacity="0.68"/>
+      <circle cx="31.5" cy="-5.2" r="1.5" fill="#23292E"/>
+      <circle cx="31.5" cy="5.2" r="1.5" fill="#23292E"/>
+    </g>
+
+    <!-- Sunlit Golden Ogon Koi -->
+    <g id="sun-gold-koi">
+      <g transform="translate(15, 20)" opacity="0.21" filter="url(#floor-shadow)">
+        <path d="M 44,0 C 38,-13 16,-15 -6,-11 C -20,-7 -31,-3.5 -38,0 C -31,3.5 -20,7 -6,11 C 16,15 38,13 44,0 Z" fill="#4E686B"/>
+      </g>
+      <g class="koi-tail">
+        <path d="M -35,0 C -50,-16 -65,-18 -60,-4 C -55,-1 -52,0 -60,4 C -65,18 -50,16 -35,0 Z" fill="url(#l-koi-gold-fin)"/>
+      </g>
+      <g class="koi-fin-l">
+        <path d="M 8,-10 C 19,-27 33,-25 27,-10 Z" fill="url(#l-koi-gold-fin)"/>
+      </g>
+      <g class="koi-fin-r">
+        <path d="M 8,10 C 19,27 33,25 27,10 Z" fill="url(#l-koi-gold-fin)"/>
+      </g>
+      <path d="M 44,0 C 38,-13 16,-15 -6,-11 C -20,-7 -31,-3.5 -38,0 C -31,3.5 -20,7 -6,11 C 16,15 38,13 44,0 Z" fill="url(#l-koi-gold)" stroke="#CFA35B" stroke-width="0.65"/>
+      <path d="M 26,0 C 6,-1.5 -10,-1 -28,0" stroke="#FFF9E6" stroke-width="2" stroke-linecap="round" stroke-opacity="0.52" fill="none"/>
+      <circle cx="34.5" cy="-5.4" r="1.5" fill="#23292E"/>
+      <circle cx="34.5" cy="5.4" r="1.5" fill="#23292E"/>
+    </g>
+
+    <!-- Focal Blush Lotus Blossom -->
+    <g id="blush-lotus">
+      <!-- Refracted shadow on travertine pool floor -->
+      <circle cx="14" cy="18" r="70" fill="#4F6668" opacity="0.16" filter="url(#lotus-shadow)"/>
+      <!-- Outer 8 blush petals -->
+      <g>
+        <path d="M 0,0 C -17,-26 -14,-56 0,-70 C 14,-56 17,-26 0,0 Z" fill="url(#petal-outer)" stroke="#D47B90" stroke-width="0.7" stroke-opacity="0.45" transform="rotate(0)"/>
+        <path d="M 0,0 C -17,-26 -14,-56 0,-70 C 14,-56 17,-26 0,0 Z" fill="url(#petal-outer)" stroke="#D47B90" stroke-width="0.7" stroke-opacity="0.45" transform="rotate(45)"/>
+        <path d="M 0,0 C -17,-26 -14,-56 0,-70 C 14,-56 17,-26 0,0 Z" fill="url(#petal-outer)" stroke="#D47B90" stroke-width="0.7" stroke-opacity="0.45" transform="rotate(90)"/>
+        <path d="M 0,0 C -17,-26 -14,-56 0,-70 C 14,-56 17,-26 0,0 Z" fill="url(#petal-outer)" stroke="#D47B90" stroke-width="0.7" stroke-opacity="0.45" transform="rotate(135)"/>
+        <path d="M 0,0 C -17,-26 -14,-56 0,-70 C 14,-56 17,-26 0,0 Z" fill="url(#petal-outer)" stroke="#D47B90" stroke-width="0.7" stroke-opacity="0.45" transform="rotate(180)"/>
+        <path d="M 0,0 C -17,-26 -14,-56 0,-70 C 14,-56 17,-26 0,0 Z" fill="url(#petal-outer)" stroke="#D47B90" stroke-width="0.7" stroke-opacity="0.45" transform="rotate(225)"/>
+        <path d="M 0,0 C -17,-26 -14,-56 0,-70 C 14,-56 17,-26 0,0 Z" fill="url(#petal-outer)" stroke="#D47B90" stroke-width="0.7" stroke-opacity="0.45" transform="rotate(270)"/>
+        <path d="M 0,0 C -17,-26 -14,-56 0,-70 C 14,-56 17,-26 0,0 Z" fill="url(#petal-outer)" stroke="#D47B90" stroke-width="0.7" stroke-opacity="0.45" transform="rotate(315)"/>
+      </g>
+      <!-- Mid-tier 8 cupped petals -->
+      <g>
+        <path d="M 0,0 C -14,-20 -12,-42 0,-54 C 12,-42 14,-20 0,0 Z" fill="url(#petal-mid)" stroke="#E397A8" stroke-width="0.6" stroke-opacity="0.4" transform="rotate(22.5)"/>
+        <path d="M 0,0 C -14,-20 -12,-42 0,-54 C 12,-42 14,-20 0,0 Z" fill="url(#petal-mid)" stroke="#E397A8" stroke-width="0.6" stroke-opacity="0.4" transform="rotate(67.5)"/>
+        <path d="M 0,0 C -14,-20 -12,-42 0,-54 C 12,-42 14,-20 0,0 Z" fill="url(#petal-mid)" stroke="#E397A8" stroke-width="0.6" stroke-opacity="0.4" transform="rotate(112.5)"/>
+        <path d="M 0,0 C -14,-20 -12,-42 0,-54 C 12,-42 14,-20 0,0 Z" fill="url(#petal-mid)" stroke="#E397A8" stroke-width="0.6" stroke-opacity="0.4" transform="rotate(157.5)"/>
+        <path d="M 0,0 C -14,-20 -12,-42 0,-54 C 12,-42 14,-20 0,0 Z" fill="url(#petal-mid)" stroke="#E397A8" stroke-width="0.6" stroke-opacity="0.4" transform="rotate(202.5)"/>
+        <path d="M 0,0 C -14,-20 -12,-42 0,-54 C 12,-42 14,-20 0,0 Z" fill="url(#petal-mid)" stroke="#E397A8" stroke-width="0.6" stroke-opacity="0.4" transform="rotate(247.5)"/>
+        <path d="M 0,0 C -14,-20 -12,-42 0,-54 C 12,-42 14,-20 0,0 Z" fill="url(#petal-mid)" stroke="#E397A8" stroke-width="0.6" stroke-opacity="0.4" transform="rotate(292.5)"/>
+        <path d="M 0,0 C -14,-20 -12,-42 0,-54 C 12,-42 14,-20 0,0 Z" fill="url(#petal-mid)" stroke="#E397A8" stroke-width="0.6" stroke-opacity="0.4" transform="rotate(337.5)"/>
+      </g>
+      <!-- Inner 6 luminous blush petals -->
+      <g>
+        <path d="M 0,0 C -10,-14 -8,-28 0,-36 C 8,-28 10,-14 0,0 Z" fill="url(#petal-inner)" transform="rotate(0)"/>
+        <path d="M 0,0 C -10,-14 -8,-28 0,-36 C 8,-28 10,-14 0,0 Z" fill="url(#petal-inner)" transform="rotate(60)"/>
+        <path d="M 0,0 C -10,-14 -8,-28 0,-36 C 8,-28 10,-14 0,0 Z" fill="url(#petal-inner)" transform="rotate(120)"/>
+        <path d="M 0,0 C -10,-14 -8,-28 0,-36 C 8,-28 10,-14 0,0 Z" fill="url(#petal-inner)" transform="rotate(180)"/>
+        <path d="M 0,0 C -10,-14 -8,-28 0,-36 C 8,-28 10,-14 0,0 Z" fill="url(#petal-inner)" transform="rotate(240)"/>
+        <path d="M 0,0 C -10,-14 -8,-28 0,-36 C 8,-28 10,-14 0,0 Z" fill="url(#petal-inner)" transform="rotate(300)"/>
+      </g>
+      <!-- Golden stamen ring & seed receptacle -->
+      <circle cx="0" cy="0" r="14.5" fill="#F2C86A" opacity="0.55"/>
+      <circle cx="0" cy="0" r="11" fill="url(#lotus-core)"/>
+      <g fill="#FFF5D4" opacity="0.88">
+        <circle cx="0" cy="-13" r="1.4"/><circle cx="9.2" cy="-9.2" r="1.4"/>
+        <circle cx="13" cy="0" r="1.4"/><circle cx="9.2" cy="9.2" r="1.4"/>
+        <circle cx="0" cy="13" r="1.4"/><circle cx="-9.2" cy="9.2" r="1.4"/>
+        <circle cx="-13" cy="0" r="1.4"/><circle cx="-9.2" cy="-9.2" r="1.4"/>
+      </g>
+      <g fill="#9E6318" opacity="0.65">
+        <circle cx="-3.5" cy="-2.5" r="1.2"/><circle cx="3.5" cy="-2.5" r="1.2"/>
+        <circle cx="0" cy="3.5" r="1.2"/><circle cx="0" cy="-0.5" r="1.1"/>
+      </g>
+    </g>
+  </defs>
+
+  <style>
+    .caustics-a {
+      animation: driftA 24s ease-in-out infinite alternate;
+      transform-origin: 800px 500px;
+    }
+    .caustics-b {
+      animation: driftB 32s ease-in-out infinite alternate;
+      transform-origin: 800px 500px;
+    }
+    @keyframes driftA {
+      0%   { transform: translate(-22px, -14px) scale(1.02) rotate(-0.7deg); opacity: 0.7; }
+      50%  { transform: translate(16px, 10px) scale(1.05) rotate(0.5deg); opacity: 0.92; }
+      100% { transform: translate(28px, -8px) scale(1.03) rotate(1.0deg); opacity: 0.74; }
+    }
+    @keyframes driftB {
+      0%   { transform: translate(24px, 12px) scale(1.03) rotate(0.8deg); opacity: 0.62; }
+      50%  { transform: translate(-16px, -10px) scale(1.01) rotate(-0.4deg); opacity: 0.84; }
+      100% { transform: translate(-24px, 16px) scale(1.04) rotate(-0.9deg); opacity: 0.66; }
+    }
+
+    .koi-tail { transform-origin: -34px 0px; animation: tailSway 3.7s ease-in-out infinite; }
+    .koi-fin-l { transform-origin: 12px -10px; animation: finL 4.3s ease-in-out infinite; }
+    .koi-fin-r { transform-origin: 12px 10px; animation: finR 4.3s ease-in-out infinite; }
+    @keyframes tailSway { 0%, 100% { transform: rotate(-9deg); } 50% { transform: rotate(9deg); } }
+    @keyframes finL { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-10deg); } }
+    @keyframes finR { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(10deg); } }
+
+    .swim-1 {
+      offset-path: path("M 170,740 C 310,880 620,860 760,720 C 900,580 660,360 390,410 C 160,455 70,625 170,740 Z");
+      offset-rotate: auto;
+      animation: swimLoop 49s linear infinite;
+    }
+    .swim-2 {
+      offset-path: path("M 260,150 C 480,95 720,175 740,310 C 760,445 500,480 300,390 C 130,315 110,190 260,150 Z");
+      offset-rotate: auto;
+      animation: swimLoop 45s linear infinite;
+      animation-delay: -15s;
+    }
+    .swim-3 {
+      offset-path: path("M 1360,790 C 1130,890 890,810 890,655 C 890,500 1160,455 1350,530 C 1510,595 1520,720 1360,790 Z");
+      offset-rotate: auto;
+      animation: swimLoop 53s linear infinite;
+      animation-delay: -26s;
+    }
+    @keyframes swimLoop {
+      from { offset-distance: 0%; }
+      to   { offset-distance: 100%; }
+    }
+
+    .ripple-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      opacity: 0;
+    }
+    .r1-a { animation: rippleExpand 12.5s cubic-bezier(0.22, 0.61, 0.36, 1) infinite; }
+    .r1-b { animation: rippleExpand 12.5s cubic-bezier(0.22, 0.61, 0.36, 1) 1.5s infinite; }
+    .r2-a { animation: rippleExpand 14.5s cubic-bezier(0.22, 0.61, 0.36, 1) 3.8s infinite; }
+    .r2-b { animation: rippleExpand 14.5s cubic-bezier(0.22, 0.61, 0.36, 1) 5.2s infinite; }
+    .r3-a { animation: rippleExpand 16s cubic-bezier(0.22, 0.61, 0.36, 1) 7s infinite; }
+    .r4-a { animation: rippleExpand 13.5s cubic-bezier(0.22, 0.61, 0.36, 1) 2s infinite; }
+    @keyframes rippleExpand {
+      0%   { transform: scale(0.22); opacity: 0; }
+      12%  { opacity: 0.48; }
+      68%  { opacity: 0.16; }
+      100% { transform: scale(1.65); opacity: 0; }
+    }
+
+    .lotus-breathe {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: lotusFloat 15s ease-in-out infinite alternate;
+    }
+    @keyframes lotusFloat {
+      0%   { transform: translate(0px, 0px) rotate(-1.4deg) scale(1); }
+      100% { transform: translate(-5px, 4px) rotate(1.6deg) scale(1.022); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .caustics-a, .caustics-b, .koi-tail, .koi-fin-l, .koi-fin-r,
+      .swim-1, .swim-2, .swim-3, .ripple-ring, .lotus-breathe {
+        animation: none !important;
+      }
+      .swim-1 { offset-distance: 18%; }
+      .swim-2 { offset-distance: 32%; }
+      .swim-3 { offset-distance: 58%; }
+      .r1-a, .r2-a { opacity: 0.28; transform: scale(0.9); }
+    }
+  </style>
+
+  <!-- 1. Sunlit Travertine Basin Floor -->
+  <rect width="1600" height="1000" fill="url(#travertine-base)"/>
+  <rect width="1600" height="1000" fill="url(#travertine-slabs)"/>
+  <rect width="1600" height="1000" fill="url(#water-wash)"/>
+
+  <!-- Travertine coping ledge lines -->
+  <rect x="28" y="28" width="1544" height="944" rx="18" fill="none" stroke="#B6A891" stroke-width="1.4" stroke-opacity="0.35"/>
+  <rect x="44" y="44" width="1512" height="912" rx="12" fill="none" stroke="#CBBFA9" stroke-width="14" stroke-opacity="0.24"/>
+
+  <!-- Submerged pale travertine pebbles -->
+  <g opacity="0.62">
+    <ellipse cx="118" cy="148" rx="34" ry="22" transform="rotate(-16 118 148)" fill="#DDD3C2"/>
+    <ellipse cx="164" cy="122" rx="22" ry="15" transform="rotate(14 164 122)" fill="#E6DDD0"/>
+    <ellipse cx="1478" cy="844" rx="40" ry="24" transform="rotate(20 1478 844)" fill="#DDD3C2"/>
+    <ellipse cx="1420" cy="884" rx="26" ry="17" transform="rotate(-12 1420 884)" fill="#E7DFD2"/>
+    <ellipse cx="136" cy="872" rx="36" ry="21" transform="rotate(-18 136 872)" fill="#DED5C4"/>
+  </g>
+
+  <!-- 2. Soft Sunlit Water Caustics -->
+  <g class="caustics-a" filter="url(#caustic-blur)">
+    <path d="M 60,210 Q 290,110 470,235 T 880,195 T 1260,275 T 1550,180" fill="none" stroke="#FFFFFF" stroke-width="20" stroke-opacity="0.42"/>
+    <path d="M 110,490 Q 360,390 610,515 T 1060,460 T 1490,545" fill="none" stroke="#9ED8DA" stroke-width="14" stroke-opacity="0.18"/>
+    <path d="M 140,760 Q 420,665 700,795 T 1180,730 T 1520,835" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-opacity="0.36"/>
+    <ellipse cx="360" cy="280" rx="190" ry="74" transform="rotate(-14 360 280)" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-opacity="0.38"/>
+    <ellipse cx="1190" cy="690" rx="215" ry="82" transform="rotate(11 1190 690)" fill="none" stroke="#A6DCDE" stroke-width="10" stroke-opacity="0.22"/>
+  </g>
+  <g class="caustics-b" filter="url(#caustic-blur)">
+    <path d="M 250,55 Q 320,315 215,575 T 345,945" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-opacity="0.32"/>
+    <path d="M 1310,60 Q 1215,345 1355,610 T 1245,945" fill="none" stroke="#A8DCDF" stroke-width="14" stroke-opacity="0.18"/>
+    <ellipse cx="470" cy="760" rx="195" ry="68" transform="rotate(14 470 760)" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-opacity="0.34"/>
+  </g>
+
+  <!-- Sunbeam & lotus reflection glows -->
+  <rect width="1600" height="1000" fill="url(#sun-glow)"/>
+  <rect width="1600" height="1000" fill="url(#lotus-halo)"/>
+
+  <!-- 3. Gently Swimming Koi -->
+  <g opacity="0.94">
+    <g class="swim-1">
+      <use href="#sun-kohaku" transform="scale(1.08)"/>
+    </g>
+    <g class="swim-2">
+      <use href="#sun-blush-koi" transform="scale(0.92)"/>
+    </g>
+    <g class="swim-3">
+      <use href="#sun-gold-koi" transform="scale(0.95)"/>
+    </g>
+  </g>
+
+  <!-- 4. Expanding Sunlit Water Ripples -->
+  <g fill="none">
+    <g transform="translate(1310, 218)">
+      <circle class="ripple-ring r1-a" cx="0" cy="0" r="118" stroke="#FFFFFF" stroke-width="1.8"/>
+      <circle class="ripple-ring r1-b" cx="0" cy="0" r="118" stroke="#7FB8BC" stroke-width="1.15"/>
+    </g>
+    <g transform="translate(360, 690)">
+      <circle class="ripple-ring r2-a" cx="0" cy="0" r="96" stroke="#FFFFFF" stroke-width="1.6"/>
+      <circle class="ripple-ring r2-b" cx="0" cy="0" r="96" stroke="#85BCC0" stroke-width="1.05"/>
+    </g>
+    <g transform="translate(1180, 720)">
+      <circle class="ripple-ring r3-a" cx="0" cy="0" r="90" stroke="#FFFFFF" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(290, 240)">
+      <circle class="ripple-ring r4-a" cx="0" cy="0" r="78" stroke="#85BCC0" stroke-width="1.1"/>
+    </g>
+  </g>
+
+  <!-- 5. Focal Blush Lotus & Sage Lily Pads (Upper-Right Bank) -->
+  <g class="lotus-breathe">
+    <!-- Supporting sage-jade lily pads with soft floor shadows -->
+    <g transform="translate(1248, 256)">
+      <ellipse cx="14" cy="18" rx="68" ry="64" fill="#4E6768" opacity="0.16" filter="url(#lotus-shadow)"/>
+      <path d="M 0,0 L -60,-22 A 64,64 0 1,1 -52,32 Z" fill="url(#lily-sage)" stroke="#5E836D" stroke-width="1" stroke-opacity="0.4"/>
+      <path d="M 0,0 L 44,-28 M 0,0 L 54,10 M 0,0 L 24,48 M 0,0 L -22,-48 M 0,0 L -18,48" stroke="#BCD4C2" stroke-width="0.9" stroke-opacity="0.45"/>
+    </g>
+    <g transform="translate(1396, 172)">
+      <ellipse cx="12" cy="16" rx="54" ry="50" fill="#4E6768" opacity="0.15" filter="url(#lotus-shadow)"/>
+      <path d="M 0,0 L 42,26 A 50,50 0 1,0 48,-8 Z" fill="url(#lily-sage-2)" stroke="#658B73" stroke-width="0.9" stroke-opacity="0.38"/>
+      <path d="M 0,0 L -36,-20 M 0,0 L -38,14 M 0,0 L 6,-42 M 0,0 L 10,40" stroke="#C5DACB" stroke-width="0.85" stroke-opacity="0.45"/>
+    </g>
+    <g transform="translate(1386, 294)">
+      <ellipse cx="10" cy="13" rx="34" ry="31" fill="#4E6768" opacity="0.13" filter="url(#lotus-shadow)"/>
+      <path d="M 0,0 L -28,-12 A 31,31 0 1,1 -24,18 Z" fill="url(#lily-sage-2)" stroke="#688D76" stroke-width="0.8" stroke-opacity="0.35"/>
+    </g>
+
+    <!-- The Blush Lotus Blossom -->
+    <g transform="translate(1312, 216) scale(1.06)">
+      <use href="#blush-lotus"/>
+    </g>
+  </g>
+
+  <!-- Secondary Lower-Left Sage Pad + Unopened Blush Lotus Bud -->
+  <g class="lotus-breathe" style="animation-delay: -7s;">
+    <g transform="translate(152, 848)">
+      <ellipse cx="12" cy="15" rx="54" ry="50" fill="#4E6768" opacity="0.14" filter="url(#lotus-shadow)"/>
+      <path d="M 0,0 L 44,-24 A 50,50 0 1,0 48,10 Z" fill="url(#lily-sage)" stroke="#5E836D" stroke-width="0.9" stroke-opacity="0.38"/>
+      <path d="M 0,0 L -34,-22 M 0,0 L -38,12 M 0,0 L -10,40 M 0,0 L 18,-38" stroke="#BCD4C2" stroke-width="0.85" stroke-opacity="0.42"/>
+    </g>
+    <!-- Delicate blush lotus bud -->
+    <g transform="translate(216, 818) rotate(32)">
+      <ellipse cx="9" cy="11" rx="18" ry="24" fill="#4E6768" opacity="0.14" filter="url(#floor-shadow)"/>
+      <path d="M 0,20 C -14,6 -12,-14 0,-26 C 12,-14 14,6 0,20 Z" fill="url(#petal-outer)"/>
+      <path d="M 0,18 C -9,4 -8,-12 0,-23 C 8,-12 9,4 0,18 Z" fill="url(#petal-inner)"/>
+      <path d="M -8,16 C -4,21 4,21 8,16 C 4,13 -4,13 -8,16 Z" fill="#6F957D"/>
+    </g>
+  </g>
+</svg>

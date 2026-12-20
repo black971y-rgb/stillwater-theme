@@ -1,0 +1,57 @@
+{
+  "id": "stillwater-light",
+  "label": "Stillwater — Sunlit Travertine",
+  "mode": "light",
+  "seeds": {
+    "background": "#F6F2EA",
+    "foreground": "#22292E",
+    "primary": "#AC465B",
+    "primaryForeground": "#FFFBF8",
+    "codeForeground": "#242D33",
+    "link": "#1F6B79",
+    "success": "#286E51",
+    "warning": "#945B14",
+    "error": "#B5383E",
+    "sidebar": "#EDE7DC",
+    "card": "#FCF9F4",
+    "homeGlow": "#E9A9B526",
+    "border": "#5B4E3F24",
+    "cardBorder": "#5B4E3F2E",
+    "sidebarStrong": "#E3DBCD",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#4A3F3342",
+    "cardBorderStrong": "#4A3F3352"
+  },
+  "syntax": {
+    "comment": "#626C71",
+    "punctuation": "#5A6368",
+    "property": "#1F6877",
+    "deleted": "#B5383E",
+    "inserted": "#266D4F",
+    "tag": "#A64155",
+    "constant": "#945616",
+    "number": "#945616",
+    "string": "#266D4F",
+    "attrName": "#874B68",
+    "builtin": "#1C6777",
+    "operator": "#685445",
+    "variable": "#263036",
+    "attrValue": "#266D4F",
+    "keyword": "#75426F",
+    "function": "#B04636",
+    "className": "#205B7D",
+    "regex": "#984F2E"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/stillwater-light-home.svg",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chat": {
+      "src": "assets/stillwater-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.72
+    }
+  }
+}

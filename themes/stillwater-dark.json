@@ -1,0 +1,57 @@
+{
+  "id": "stillwater-dark",
+  "label": "Stillwater — Moonlit Basalt",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0D1218",
+    "foreground": "#E4ECF2",
+    "primary": "#E06D53",
+    "primaryForeground": "#0D1218",
+    "codeForeground": "#D7E4EC",
+    "link": "#7BC8D6",
+    "success": "#6EC49C",
+    "warning": "#E6B86A",
+    "error": "#EE7B78",
+    "sidebar": "#0A0F14",
+    "card": "#131B24",
+    "homeGlow": "#7BC8D622",
+    "border": "#8EB4C829",
+    "cardBorder": "#9BC2D633",
+    "sidebarStrong": "#080C10",
+    "cardStrong": "#17212C",
+    "borderStrong": "#9BC2D64D",
+    "cardBorderStrong": "#A9CFE25C"
+  },
+  "syntax": {
+    "comment": "#7791A4",
+    "punctuation": "#8EA6B8",
+    "property": "#8CCAE0",
+    "deleted": "#EE7B78",
+    "inserted": "#6EC49C",
+    "tag": "#E3856B",
+    "constant": "#E6B86A",
+    "number": "#E6B86A",
+    "string": "#85CFA9",
+    "attrName": "#DFAAC9",
+    "builtin": "#7BC8D6",
+    "operator": "#9FB8C9",
+    "variable": "#DCE7EF",
+    "attrValue": "#85CFA9",
+    "keyword": "#BDA8EC",
+    "function": "#7CC2E4",
+    "className": "#F0C682",
+    "regex": "#E4917B"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/stillwater-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chat": {
+      "src": "assets/stillwater-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.72
+    }
+  }
+}

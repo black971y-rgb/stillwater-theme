@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <clipPath id="pool-clip">
+      <circle cx="128" cy="128" r="100"/>
+    </clipPath>
+    <linearGradient id="basalt-half" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#17232E"/>
+      <stop offset="100%" stop-color="#0B1117"/>
+    </linearGradient>
+    <linearGradient id="travertine-half" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF6EE"/>
+      <stop offset="100%" stop-color="#E7DEC9"/>
+    </linearGradient>
+    <linearGradient id="rim-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7BC8D6"/>
+      <stop offset="50%" stop-color="#D89AA8"/>
+      <stop offset="100%" stop-color="#E06D53"/>
+    </linearGradient>
+    <radialGradient id="lotus-petal" cx="50%" cy="25%" r="75%">
+      <stop offset="0%" stop-color="#FFF2F5"/>
+      <stop offset="55%" stop-color="#F0B3C2"/>
+      <stop offset="100%" stop-color="#C9647C"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer subtle stone border ring (legible on both dark and light UI) -->
+  <circle cx="128" cy="128" r="104" fill="#18222B" opacity="0.18"/>
+  <circle cx="128" cy="128" r="101.5" fill="none" stroke="url(#rim-grad)" stroke-width="3" opacity="0.85"/>
+
+  <g clip-path="url(#pool-clip)">
+    <!-- Moonlit basalt upper-left half -->
+    <rect x="24" y="24" width="208" height="208" fill="url(#basalt-half)"/>
+    <!-- Sunlit travertine lower-right sweeping water curve -->
+    <path d="M 28,194 C 82,188 118,144 134,116 C 152,84 188,62 232,62 L 232,232 L 28,232 Z" fill="url(#travertine-half)"/>
+
+    <!-- Soft concentric ripples -->
+    <circle cx="128" cy="128" r="76" fill="none" stroke="#7BC8D6" stroke-width="1.2" opacity="0.28"/>
+    <circle cx="128" cy="128" r="52" fill="none" stroke="#FFFFFF" stroke-width="1.1" opacity="0.25"/>
+    <circle cx="158" cy="156" r="34" fill="none" stroke="#7AAEA8" stroke-width="1.2" opacity="0.32"/>
+
+    <!-- Graceful swimming Kohaku Koi in basalt half -->
+    <g transform="translate(96, 98) rotate(-32)">
+      <!-- Subtle depth shadow -->
+      <ellipse cx="4" cy="7" rx="34" ry="11" fill="#05080B" opacity="0.35"/>
+      <!-- Pectoral fins -->
+      <path d="M 4,-7 C 14,-22 24,-20 18,-6 Z" fill="#F2ECE4" opacity="0.72"/>
+      <path d="M 4,7 C 14,22 24,20 18,6 Z" fill="#F2ECE4" opacity="0.72"/>
+      <!-- Tail fin -->
+      <path d="M -26,0 C -39,-13 -48,-12 -43,-2 C -39,0 -39,0 -43,2 C -48,12 -39,13 -26,0 Z" fill="#F2ECE4" opacity="0.82"/>
+      <!-- Body -->
+      <path d="M 32,0 C 26,-11 6,-13 -12,-7 C -20,-4 -26,-2 -30,0 C -26,2 -20,4 -12,7 C 6,13 26,11 32,0 Z" fill="#F6F1EA"/>
+      <!-- Vermilion kohaku markings -->
+      <path d="M 22,-4 C 14,-10 4,-9 0,-3 C 4,1 14,2 22,-4 Z" fill="#DF5C42"/>
+      <path d="M -3,-6 C -11,-7 -18,-4 -19,1 C -13,5 -5,4 -1,0 Z" fill="#DF5C42"/>
+      <!-- Eyes -->
+      <circle cx="24" cy="-4.5" r="1.4" fill="#131B24"/>
+      <circle cx="24" cy="4.5" r="1.4" fill="#131B24"/>
+    </g>
+
+    <!-- Blush Lotus in sunlit travertine half -->
+    <g transform="translate(158, 158)">
+      <!-- Sage lily pad -->
+      <path d="M -30,-4 A 30,30 0 1,1 -26,12 L -4,2 Z" fill="#7CA089" opacity="0.92"/>
+      <path d="M -4,2 L 16,-14 M -4,2 L 22,6 M -4,2 L 0,24" stroke="#A7C4B0" stroke-width="0.9" opacity="0.5"/>
+      <!-- Outer lotus petals -->
+      <g>
+        <path d="M 0,0 C -7,-12 -6,-23 0,-28 C 6,-23 7,-12 0,0 Z" fill="url(#lotus-petal)" transform="rotate(0)"/>
+        <path d="M 0,0 C -7,-12 -6,-23 0,-28 C 6,-23 7,-12 0,0 Z" fill="url(#lotus-petal)" transform="rotate(60)"/>
+        <path d="M 0,0 C -7,-12 -6,-23 0,-28 C 6,-23 7,-12 0,0 Z" fill="url(#lotus-petal)" transform="rotate(120)"/>
+        <path d="M 0,0 C -7,-12 -6,-23 0,-28 C 6,-23 7,-12 0,0 Z" fill="url(#lotus-petal)" transform="rotate(180)"/>
+        <path d="M 0,0 C -7,-12 -6,-23 0,-28 C 6,-23 7,-12 0,0 Z" fill="url(#lotus-petal)" transform="rotate(240)"/>
+        <path d="M 0,0 C -7,-12 -6,-23 0,-28 C 6,-23 7,-12 0,0 Z" fill="url(#lotus-petal)" transform="rotate(300)"/>
+      </g>
+      <!-- Inner petals -->
+      <g opacity="0.95">
+        <path d="M 0,0 C -5,-9 -4,-17 0,-20 C 4,-17 5,-9 0,0 Z" fill="#FFF2F5" transform="rotate(30)"/>
+        <path d="M 0,0 C -5,-9 -4,-17 0,-20 C 4,-17 5,-9 0,0 Z" fill="#FFF2F5" transform="rotate(90)"/>
+        <path d="M 0,0 C -5,-9 -4,-17 0,-20 C 4,-17 5,-9 0,0 Z" fill="#FFF2F5" transform="rotate(150)"/>
+        <path d="M 0,0 C -5,-9 -4,-17 0,-20 C 4,-17 5,-9 0,0 Z" fill="#FFF2F5" transform="rotate(210)"/>
+        <path d="M 0,0 C -5,-9 -4,-17 0,-20 C 4,-17 5,-9 0,0 Z" fill="#FFF2F5" transform="rotate(270)"/>
+        <path d="M 0,0 C -5,-9 -4,-17 0,-20 C 4,-17 5,-9 0,0 Z" fill="#FFF2F5" transform="rotate(330)"/>
+      </g>
+      <!-- Golden center -->
+      <circle cx="0" cy="0" r="6" fill="#E6B655"/>
+      <circle cx="0" cy="0" r="3" fill="#C78A28"/>
+    </g>
+  </g>
+</svg>
